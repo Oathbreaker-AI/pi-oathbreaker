@@ -1,0 +1,21 @@
+{
+  "name": "pi-oathbreaker",
+  "version": "0.1.0",
+  "description": "Oathbreaker AI provider for the Pi coding agent: abliterated GLM, DeepSeek, Kimi and Qwen models with 1M context, images and live prices.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Oathbreaker AI (https://oathbreaker.ai)",
+  "homepage": "https://oathbreaker.ai/agents#pi",
+  "repository": { "type": "git", "url": "git+https://github.com/Oathbreaker-AI/pi-oathbreaker.git" },
+  "bugs": "https://github.com/Oathbreaker-AI/pi-oathbreaker/issues",
+  "keywords": ["pi-package", "pi-extension", "pi-provider", "pi", "oathbreaker", "abliterated", "uncensored", "glm", "deepseek", "kimi", "qwen", "llm"],
+  "files": ["extensions", "README.md", "CHANGELOG.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions/oathbreaker.ts"] },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check:live": "node tests/check-live.mjs"
+  },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
+  "peerDependenciesMeta": { "@earendil-works/pi-coding-agent": { "optional": true } },
+  "engines": { "node": ">=22" }
+}
