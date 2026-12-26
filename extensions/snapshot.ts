@@ -1,7 +1,7 @@
 import type { LiveModel } from "./catalog.ts";
 
-// GET https://oathbreaker.ai/v1/models on 2026-12-24. Used until the live list has loaded.
-export const SNAPSHOT_TIME = Date.UTC(2026, 11, 24);
+// GET https://oathbreaker.ai/v1/models on 2026-12-26. Used until the live list has loaded.
+export const SNAPSHOT_TIME = Date.UTC(2026, 11, 26);
 export const SNAPSHOT: LiveModel[] = [
 	{
 		"id": "oathbreaker-glm-5.4",
@@ -51,7 +51,7 @@ export const SNAPSHOT: LiveModel[] = [
 	{
 		"id": "oathbreaker-deepseek-v4.1-flash-1214",
 		"name": "Oathbreaker DeepSeek — V4.1 Flash 1214 Abliterated",
-		"context_length": 524288,
+		"context_length": 1048576,
 		"max_output_tokens": 32768,
 		"pricing": {
 			"prompt": "0.0000004",
@@ -68,7 +68,7 @@ export const SNAPSHOT: LiveModel[] = [
 	{
 		"id": "oathbreaker-deepseek-v4.1-flash-fast",
 		"name": "Oathbreaker DeepSeek Fast — V4.1 Flash 1017 Abliterated",
-		"context_length": 524288,
+		"context_length": 1048576,
 		"max_output_tokens": 32768,
 		"pricing": {
 			"prompt": "0.0000005",

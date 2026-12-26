@@ -32,8 +32,8 @@ Switch with `/model`. Prices are in USD per million tokens.
 | [`oathbreaker-glm-5.4`](https://oathbreaker.ai/models/glm-5-4-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Long coding and agent tasks | 1,048,576 | Yes | $3.00 | $0.30 | $4.00 |
 | [`oathbreaker-glm-5.3`](https://oathbreaker.ai/models/glm-5-3-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Everyday coding | 1,048,576 | Text | $3.00 | $0.30 | $4.00 |
 | [`oathbreaker-glm-5.3-flash`](https://oathbreaker.ai/models/glm-5-3-flash-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Quick, low-cost tasks | 1,048,576 | Yes | $0.40 | $0.05 | $1.20 |
-| [`oathbreaker-deepseek-v4.1-flash-1214`](https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Agents at low token prices | 524,288 | Yes | $0.40 | $0.05 | $1.20 |
-| `oathbreaker-deepseek-v4.1-flash-fast` | A faster DeepSeek route | 524,288 | Yes | $0.50 | $0.05 | $1.50 |
+| [`oathbreaker-deepseek-v4.1-flash-1214`](https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Agents at low token prices | 1,048,576 | Yes | $0.40 | $0.05 | $1.20 |
+| `oathbreaker-deepseek-v4.1-flash-fast` | A faster DeepSeek route | 1,048,576 | Yes | $0.50 | $0.05 | $1.50 |
 | [`oathbreaker-kimi-k3.1-pro`](https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | The hardest problems | 524,288 | Yes | $4.50 | $0.45 | $7.00 |
 | [`oathbreaker-qwen4-35b-a3b`](https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Background and bulk work | 524,288 | Yes | $0.16 | $0.02 | $0.48 |
 

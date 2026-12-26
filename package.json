@@ -1,6 +1,6 @@
 {
   "name": "pi-oathbreaker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Oathbreaker AI provider for the Pi coding agent: abliterated GLM, DeepSeek, Kimi and Qwen models with 1M context, images and live prices.",
   "type": "module",
   "license": "MIT",
