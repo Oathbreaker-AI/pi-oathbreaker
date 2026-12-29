@@ -1,7 +1,7 @@
 import type { LiveModel } from "./catalog.ts";
 
-// GET https://oathbreaker.ai/v1/models on 2026-12-26. Used until the live list has loaded.
-export const SNAPSHOT_TIME = Date.UTC(2026, 11, 26);
+// GET https://oathbreaker.ai/v1/models on 2026-12-29. Used until the live list has loaded.
+export const SNAPSHOT_TIME = Date.UTC(2026, 11, 29);
 export const SNAPSHOT: LiveModel[] = [
 	{
 		"id": "oathbreaker-glm-5.4",
@@ -114,6 +114,17 @@ export const SNAPSHOT: LiveModel[] = [
 				"text",
 				"image"
 			]
+		}
+	},
+	{
+		"id": "oathbreaker-hy4.1-flash",
+		"name": "Oathbreaker Hy — Hy4.1 Flash Abliterated",
+		"context_length": 356882,
+		"max_output_tokens": 32768,
+		"pricing": {
+			"prompt": "0.00000016",
+			"completion": "0.00000048",
+			"input_cache_read": "0.00000002"
 		}
 	}
 ];
