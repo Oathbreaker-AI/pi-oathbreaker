@@ -1,7 +1,7 @@
 import type { LiveModel } from "./catalog.ts";
 
-// GET https://oathbreaker.ai/v1/models on 2026-12-29. Used until the live list has loaded.
-export const SNAPSHOT_TIME = Date.UTC(2026, 11, 29);
+// GET https://oathbreaker.ai/v1/models on 2026-12-30. Used until the live list has loaded.
+export const SNAPSHOT_TIME = Date.UTC(2026, 11, 30);
 export const SNAPSHOT: LiveModel[] = [
 	{
 		"id": "oathbreaker-glm-5.4",
@@ -125,6 +125,23 @@ export const SNAPSHOT: LiveModel[] = [
 			"prompt": "0.00000016",
 			"completion": "0.00000048",
 			"input_cache_read": "0.00000002"
+		}
+	},
+	{
+		"id": "oathbreaker-muse-glimmer-1.5",
+		"name": "Oathbreaker Muse — Muse Glimmer 1.5 Abliterated",
+		"context_length": 131072,
+		"max_output_tokens": 20480,
+		"pricing": {
+			"prompt": "0.00000016",
+			"completion": "0.00000048",
+			"input_cache_read": "0.00000002"
+		},
+		"architecture": {
+			"input_modalities": [
+				"text",
+				"image"
+			]
 		}
 	}
 ];

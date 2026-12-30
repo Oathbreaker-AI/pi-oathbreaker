@@ -1,6 +1,6 @@
 # Oathbreaker AI for Pi
 
-Run [Pi](https://pi.dev), the terminal coding agent, on [Oathbreaker AI](https://oathbreaker.ai/?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker)'s abliterated models: GLM-5.4, GLM-5.3, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen4 and Hy4.1 Flash. One API key, prepaid credit, and up to 1,048,576 tokens of context.
+Run [Pi](https://pi.dev), the terminal coding agent, on [Oathbreaker AI](https://oathbreaker.ai/?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker)'s abliterated models: GLM-5.4, GLM-5.3, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen4, Hy4.1 Flash and Muse Glimmer 1.5. One API key, prepaid credit, and up to 1,048,576 tokens of context.
 
 ## Install
 
@@ -37,6 +37,7 @@ Switch with `/model`. Prices are in USD per million tokens.
 | [`oathbreaker-kimi-k3.1-pro`](https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | The hardest problems | 524,288 | Yes | $4.50 | $0.45 | $7.00 |
 | [`oathbreaker-qwen4-35b-a3b`](https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Background and bulk work | 524,288 | Yes | $0.16 | $0.02 | $0.48 |
 | [`oathbreaker-hy4.1-flash`](https://oathbreaker.ai/models/hy4-1-flash-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Everyday work at the lowest price | 356,882 | Text | $0.16 | $0.02 | $0.48 |
+| [`oathbreaker-muse-glimmer-1.5`](https://oathbreaker.ai/models/muse-glimmer-1-5-abliterated?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) | Agent loops and coding at the lowest price | 131,072 | Text, images | $0.16 | $0.02 | $0.48 |
 
 The [pricing page](https://oathbreaker.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=pi-oathbreaker) has the current prices, and members pay less.
 
